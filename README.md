@@ -17,7 +17,7 @@ A mobile app provides delivery and taxi drivers services.
 
 <p align="center">
   <img width="200" height="400" src="https://googleusercontent.com/1zWLOSAJcvAiQSsoTIZd_7PBwSztmWMCg">
-  <img width="200" height="400" src="">
+  <img width="200" height="400" src="https://googleusercontent.com/1zWLOSAJcvAiQSsoTIZd_7PBwSztmWMCg">
 </p>
 
 <p align="center">
