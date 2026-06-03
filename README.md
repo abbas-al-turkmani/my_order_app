@@ -1,16 +1,21 @@
 # my_delivery
 
-A new Flutter project.
+A mobile app provides delivery and taxi drivers services.
 
-## Getting Started
+# Featuers
 
-This project is a starting point for a Flutter application.
+1. Choose what you want to order; (products, groceries or taxi driver).
+2. Shopping cart to fill want you want to buy.
+3. Change app color theme; (White and Dark).
+4. Change app language; (English and arabic). with applity to add new languge.
 
-A few resources to get you started if this is your first Flutter project:
+# The packages used in this project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+`flutter_bloc` - for state management. `dio` - for handling api requests `get_it` - to provide dependince injection service `easy_localization` - to handle changing app language `flutter_gen` - orginize files `dartz` `awesome_snackbar_content` `fancy_bottom_navigation_plus` `flutter_native_splash` `flutter_otp_text_field` `iconsax` `iconsax_linear` `permission_handler` `pretty_dio_logger` `theme_tailor_annotation` `build_runner` `flutter_gen_runner` `flutter_lints` `theme_tailor`
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+# Preview
+
+<p align="center">
+  <img width="200" height="400" src="">
+  <img width="200" height="400" src="">
+</p>
