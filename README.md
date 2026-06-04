@@ -15,12 +15,73 @@ A mobile app provides delivery and taxi drivers services.
 
 # Preview
 
+The following previews shows how to login in to the app:
+
 <p align="center">
-  <img width="200" height="400" src="https://googleusercontent.com/1zWLOSAJcvAiQSsoTIZd_7PBwSztmWMCg">
-  <img width="200" height="400" src="https://googleusercontent.com/1zWLOSAJcvAiQSsoTIZd_7PBwSztmWMCg">
+  <img width="200" height="400" src="./previews/1.jpg" style="margin:0 50px 0 0">
+  <img width="200" height="400" src="./previews/2.jpg">
 </p>
 
 <p align="center">
-  <img width="200" height="400" src="">
-  <img width="200" height="400" src="">
+  <img width="200" height="400" src="./previews/3.jpg" style="margin:0 50px 0 0">
+  <img width="200" height="400" src="./previews/4.jpg">
+</p>
+
+The following shows the home page:
+
+<p align="center">
+  <img width="200" height="400" src="./previews/5.jpg" style="margin:0 50px 0 0">
+  <img width="200" height="400" src="./previews/6.jpg">
+</p>
+
+<p align="center">
+  <img width="200" height="400" src="./previews/7.jpg">
+</p>
+
+The following shows how to order a taxi:
+
+<p align="center">
+  <img width="200" height="400" src="./previews/8.jpg" style="margin:0 50px 0 0">
+  <img width="200" height="400" src="./previews/9.jpg">
+</p>
+
+<p align="center">
+  <img width="200" height="400" src="./previews/10.jpg">
+</p>
+
+The following shows the food store:
+
+<p align="center">
+  <img width="200" height="400" src="./previews/11.jpg" style="margin:0 50px 0 0">
+  <img width="200" height="400" src="./previews/12.jpg">
+</p>
+
+The following shows the groceries store:
+
+<p align="center">
+  <img width="200" height="400" src="./previews/13.jpg" style="margin:0 50px 0 0">
+  <img width="200" height="400" src="./previews/14.jpg">
+</p>
+
+<p align="center">
+  <img width="200" height="400" src="./previews/14.jpg" style="margin:0 50px 0 0">
+  <img width="200" height="400" src="./previews/15.jpg">
+</p>
+
+<p align="center">
+  <img width="200" height="400" src="./previews/16.jpg">
+</p>
+
+The following shows the orders page; which includes the previews orders:
+
+<p align="center">
+  <img width="200" height="400" src="./previews/17.jpg" style="margin:0 50px 0 0">
+  <img width="200" height="400" src="./previews/18.jpg">
+</p>
+
+Finally! the following shows the settings:
+
+<p align="center">
+  <img width="200" height="400" src="./previews/19.jpg" style="margin:0 50px 0 0">
+  <img width="200" height="400" src="./previews/20.jpg">
 </p>
