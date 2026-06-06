@@ -13,7 +13,7 @@ wants, create cart, and order the cart he created or ask for a Taxi driver.​
 
 # The packages used in this project:
 
-`flutter_bloc` - for state management. `dio` - for handling api requests `get_it` - to provide dependince injection service `easy_localization` - to handle changing app language `flutter_gen` - orginize files `dartz` `awesome_snackbar_content` `fancy_bottom_navigation_plus` `flutter_native_splash` `flutter_otp_text_field` `iconsax` `iconsax_linear` `permission_handler` `pretty_dio_logger` `theme_tailor_annotation` `build_runner` `flutter_gen_runner` `flutter_lints` `theme_tailor`
+`flutter_bloc` - for state management. `dio` - for handling api requests `get_it` - to provide dependince injection service `easy_localization` - to handle changing app language `flutter_gen` - Used to orginize files `dartz` `awesome_snackbar_content` `fancy_bottom_navigation_plus` `flutter_native_splash` `flutter_otp_text_field` `iconsax` `iconsax_linear` `permission_handler` `pretty_dio_logger` `theme_tailor_annotation` `build_runner` `flutter_gen_runner` `flutter_lints` `theme_tailor`
 
 # Preview
 
