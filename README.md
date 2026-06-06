@@ -1,6 +1,8 @@
 # my_delivery
 
-A mobile app provides delivery and taxi drivers services.
+My Order. A mobile application provides delivery Services, such as Taxi Drivers, Deliver Food from
+restaurants and Deliver Groceries, by providing for the customer the ability to pick up the service he
+wants, create cart, and order the cart he created or ask for a Taxi driver.​
 
 # Featuers
 
