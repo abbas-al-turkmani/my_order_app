@@ -6,10 +6,10 @@ wants, create cart, and order the cart he created or ask for a Taxi driver.​
 
 # Featuers
 
-1. Choose what you want to order; (products, groceries or taxi driver).
+1. Choose what you want to order; (products, groceries, or taxi driver).
 2. Shopping cart to fill want you want to buy.
 3. Change app color theme; (White and Dark).
-4. Change app language; (English and arabic). with applity to add new languge.
+4. Change app language; (English and arabic). with ability to add new Language.
 
 # The packages used in this project:
 
